@@ -2,7 +2,7 @@
 
 Small tools that save you money. Work out what you actually keep before you pick a payment method.
 
-**Home** [ecoik.com](https://ecoik.com) · **Tools** [tools.ecoik.com](https://tools.ecoik.com)
+**Home** [ecoik.com](https://ecoik.com) · **Tools** [tools.ecoik.com](https://tools.ecoik.com) · **X** [@ecoiklab](https://x.com/ecoiklab)
 
 ## What we build
 
@@ -22,7 +22,7 @@ Contact: hello@ecoik.com (replies within two business days)
 
 做帮你省钱的小工具。先算到手多少，再决定用不用。
 
-**主站** [ecoik.com](https://ecoik.com) · **工具站** [tools.ecoik.com](https://tools.ecoik.com)
+**主站** [ecoik.com](https://ecoik.com) · **工具站** [tools.ecoik.com](https://tools.ecoik.com) · **X** [@ecoiklab](https://x.com/ecoiklab)
 
 ## 在做的
 
