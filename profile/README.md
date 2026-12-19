@@ -1,3 +1,22 @@
+# Ecoik
+
+Small tools that save you money. Work out what you actually keep before you pick a payment method.
+
+**Home** [ecoik.com](https://ecoik.com) · **Tools** [tools.ecoik.com](https://tools.ecoik.com)
+
+## What we build
+
+- **Payout calculators**: WeChat virtual payments, Telegram Stars, commission vs subscription payback. Rates checked against official terms, promo and standard rates shown separately. [tools.ecoik.com](https://tools.ecoik.com)
+- **Tool Check Lab**: a weekly teardown of how a tool charges — what it sells, how it takes money, and whether an indie developer in mainland China can copy it. [Telegram channel](https://t.me/toolchecklab) · [Archive](https://tools.ecoik.com/archive)
+- **Submission review bot**: channel submissions, review, and scheduling with per-channel isolation. MIT licensed. [toolchecklab-bot](https://github.com/ecoik/toolchecklab-bot)
+- **Photo resize & compress**: a WeChat mini program that resizes up to 12 photos at once to under 500K for application forms. Everything runs locally, nothing is uploaded. Search the full name in WeChat.
+
+Submit your own tool for a teardown (free): [@toolchecklab_bot](https://t.me/toolchecklab_bot)
+
+Contact: hello@ecoik.com (replies within two business days)
+
+---
+
 # 易科 Ecoik
 
 做帮你省钱的小工具。先算到手多少，再决定用不用。
@@ -14,11 +33,3 @@
 投稿自己的工具被拆（不收费）：[@toolchecklab_bot](https://t.me/toolchecklab_bot)
 
 联系：hello@ecoik.com（工作日 48 小时内回复）
-
----
-
-Small tools that save you money. Work out what you actually keep before you pick a payment method.
-
-Calculators for WeChat virtual payments, Telegram Stars payouts, and commission-vs-subscription payback — rates checked against official terms, promo and standard rates shown separately. Weekly teardowns of how tools charge. An open-source Telegram submission-review bot (MIT).
-
-[ecoik.com](https://ecoik.com) · [tools.ecoik.com](https://tools.ecoik.com) · hello@ecoik.com
