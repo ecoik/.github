@@ -2,6 +2,8 @@
 
 Helping small tools become real businesses. Today: pricing teardowns, payout calculators, bots and miniprograms, plus open-source deployment and custom work.
 
+Built for indie developers: teardowns are the map, bots, templates and open-source deployment are the shovels, and our calculators and miniprogram are the working samples. Teardowns and submissions stay free; a paid tier waits until demand signals say it is time.
+
 **Home** [ecoik.com](https://ecoik.com) · **Tools** [tools.ecoik.com](https://tools.ecoik.com) · **X** [@ecoiklab](https://x.com/ecoiklab)
 
 ## What we build
@@ -23,6 +25,8 @@ Contact: hello@ecoik.com (replies within two business days)
 # 易科 Ecoik
 
 让小工具也能做成一门生意。现在做收费拆解、计算器、bot 和小程序，也接开源部署与定制。
+
+服务独立开发者：拆解是地图，bot、模板和开源部署是铲子，计算器和小程序是自有样本。拆解与投稿保持免费，收费版等订阅、投稿和询价信号够了再上。
 
 **主站** [ecoik.com](https://ecoik.com) · **工具站** [tools.ecoik.com](https://tools.ecoik.com) · **X** [@ecoiklab](https://x.com/ecoiklab)
 
